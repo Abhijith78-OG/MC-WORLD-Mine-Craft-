@@ -16,7 +16,9 @@ With a commitment to quality, innovation, and the spirit of adventure, MC WORLD 
 
 **TO DOWNLOAD THE MC WORLD**
 Step 1 : Download the zip file 
+
 Step 2 : Extract the zip file and you will get HTML
+
 Step 3 : Click the HTML file and play!
 
 **NOTE** : this version  works only on Computers and laptops
